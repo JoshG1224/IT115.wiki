@@ -1,7 +1,8 @@
 [Home](https://github.com/JoshG1224/IT115/wiki)
-1. [Machine Learning](https://github.com/JoshG1224/IT115/wiki/Machine-Learning/_edit)
-1. [Artificial Intelligence](https://github.com/JoshG1224/IT115/wiki/Artificial-Intelligence-%28AI%29/_edit)
-1. [The Evolution Of Linux](https://github.com/JoshG1224/IT115/wiki/The-Evolution-Of-Linux/_edit)
 
+1. [first](https://github.com/JoshG1224/IT115/wiki/The-Evolution-Of-Windows)
+1. [second](https://github.com/JoshG1224/IT115/wiki/The-Evolution-Of-Linux)
+1. [third](https://github.com/JoshG1224/IT115/wiki/Artificial-Intelligence-(AI))
+1. [fourth](https://github.com/JoshG1224/IT115/wiki/Machine-Learning)
 
 Content Here
