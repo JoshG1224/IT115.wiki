@@ -1,3 +1,3 @@
 Content here.
 
-((<https://github.com/JoshG1224/IT115/wiki>) "here")
+Redirect Here <https://github.com/JoshG1224/IT115/wiki>
