@@ -1,4 +1,4 @@
-# Assignment 2: Build a Wiki as a team
+Assignment 2: Build a Wiki as a team
 
 * [The Evolution Of Windows](https://github.com/JoshG1224/IT115/wiki/The-Evolution-Of-Windows)
 * [The Evolution Of Linux](https://github.com/JoshG1224/IT115/wiki/The-Evolution-Of-Linux)
