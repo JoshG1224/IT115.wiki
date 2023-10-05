@@ -1,6 +1,6 @@
 # Assignment 2: Build a Wiki as a team
 
-1. first
-1. second
-1. third
-1. fourth
+1. [first](https://github.com/JoshG1224/IT115/wiki/The-Evolution-Of-Windows)
+1. [second](https://github.com/JoshG1224/IT115/wiki/The-Evolution-Of-Linux)
+1. [third](https://github.com/JoshG1224/IT115/wiki/Artificial-Intelligence-(AI))
+1. [fourth](https://github.com/JoshG1224/IT115/wiki/Machine-Learning)
